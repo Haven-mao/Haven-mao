@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 480 220" role="img" aria-labelledby="calendar-title calendar-description">
 <title id="calendar-title">Haven-mao 的近半年三维贡献日历</title>
-<desc id="calendar-description">2026-06-07 至 2026-12-06，1211 次贡献。每根柱子表示一天，柱高与贡献数成正比。</desc>
-<metadata>{&quot;user&quot;: &quot;Haven-mao&quot;, &quot;source&quot;: &quot;https://github.com/users/Haven-mao/contributions&quot;, &quot;from&quot;: &quot;2026-06-07&quot;, &quot;to&quot;: &quot;2026-12-06&quot;, &quot;days&quot;: 183, &quot;contributions&quot;: 1211, &quot;active_days&quot;: 152, &quot;max_in_a_day&quot;: 34}</metadata>
+<desc id="calendar-description">2026-06-07 至 2026-12-08，1227 次贡献。每根柱子表示一天，柱高与贡献数成正比。</desc>
+<metadata>{&quot;user&quot;: &quot;Haven-mao&quot;, &quot;source&quot;: &quot;https://github.com/users/Haven-mao/contributions&quot;, &quot;from&quot;: &quot;2026-06-07&quot;, &quot;to&quot;: &quot;2026-12-08&quot;, &quot;days&quot;: 185, &quot;contributions&quot;: 1227, &quot;active_days&quot;: 154, &quot;max_in_a_day&quot;: 34}</metadata>
 <rect width="480" height="220" fill="#ffffff"/>
 <defs><filter id="left-shade"><feComponentTransfer><feFuncR type="linear" slope="0.6"/><feFuncG type="linear" slope="0.6"/><feFuncB type="linear" slope="0.6"/></feComponentTransfer></filter>
 <filter id="right-shade"><feComponentTransfer><feFuncR type="linear" slope="0.2"/><feFuncG type="linear" slope="0.2"/><feFuncB type="linear" slope="0.2"/></feComponentTransfer></filter></defs>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif" fill="#1f2328">
 <text x="24" y="24" font-size="12" font-weight="600">Haven-mao</text>
-<text x="456" y="24" text-anchor="end" font-size="10" fill="#59636e">2026-06-07 至 2026-12-06</text>
+<text x="456" y="24" text-anchor="end" font-size="10" fill="#59636e">2026-06-07 至 2026-12-08</text>
 </g><g transform="translate(10 44) scale(4) translate(12 0)">
 <g transform="translate(0.00 0)">
 <g data-date="2026-06-07" data-count="2" transform="translate(-0.00 5.647)">
@@ -1128,11 +1128,11 @@
 <path fill="#9be9a8" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.882 L0 1.882 Z"/>
 <path fill="#9be9a8" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.882 L1.7 2.882 Z"/>
 </g>
-<g data-date="2026-12-02" data-count="1" transform="translate(-5.10 8.824)">
-<title>2026-12-02: 1 contributions</title>
+<g data-date="2026-12-02" data-count="4" transform="translate(-5.10 8.294)">
+<title>2026-12-02: 4 contributions</title>
 <path fill="#9be9a8" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#9be9a8" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.176 L0 1.176 Z"/>
-<path fill="#9be9a8" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.176 L1.7 2.176 Z"/>
+<path fill="#9be9a8" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.706 L0 1.706 Z"/>
+<path fill="#9be9a8" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.706 L1.7 2.706 Z"/>
 </g>
 <g data-date="2026-12-03" data-count="2" transform="translate(-6.80 9.647)">
 <title>2026-12-03: 2 contributions</title>
@@ -1140,11 +1140,11 @@
 <path fill="#9be9a8" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.353 L0 1.353 Z"/>
 <path fill="#9be9a8" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.353 L1.7 2.353 Z"/>
 </g>
-<g data-date="2026-12-04" data-count="4" transform="translate(-8.50 10.294)">
-<title>2026-12-04: 4 contributions</title>
-<path fill="#9be9a8" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#9be9a8" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.706 L0 1.706 Z"/>
-<path fill="#9be9a8" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.706 L1.7 2.706 Z"/>
+<g data-date="2026-12-04" data-count="9" transform="translate(-8.50 9.412)">
+<title>2026-12-04: 9 contributions</title>
+<path fill="#40c463" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#40c463" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.588 L0 2.588 Z"/>
+<path fill="#40c463" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.588 L1.7 3.588 Z"/>
 </g>
 <g data-date="2026-12-05" data-count="0" transform="translate(-10.20 12.000)">
 <title>2026-12-05: 0 contributions</title>
@@ -1160,12 +1160,24 @@
 <path fill="#9be9a8" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.176 L0 1.176 Z"/>
 <path fill="#9be9a8" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.176 L1.7 2.176 Z"/>
 </g>
+<g data-date="2026-12-07" data-count="5" transform="translate(-1.70 6.118)">
+<title>2026-12-07: 5 contributions</title>
+<path fill="#9be9a8" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#9be9a8" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.882 L0 1.882 Z"/>
+<path fill="#9be9a8" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.882 L1.7 2.882 Z"/>
+</g>
+<g data-date="2026-12-08" data-count="3" transform="translate(-3.40 7.471)">
+<title>2026-12-08: 3 contributions</title>
+<path fill="#9be9a8" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#9be9a8" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.529 L0 1.529 Z"/>
+<path fill="#9be9a8" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.529 L1.7 2.529 Z"/>
+</g>
 </g>
 </g>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif" fill="#1f2328">
-<text x="304" y="70" font-size="20" font-weight="600">1,211</text>
+<text x="304" y="70" font-size="20" font-weight="600">1,227</text>
 <text x="304" y="85" font-size="10" fill="#59636e">区间贡献</text>
-<text x="304" y="111" font-size="20" font-weight="600">152</text>
+<text x="304" y="111" font-size="20" font-weight="600">154</text>
 <text x="304" y="126" font-size="10" fill="#59636e">活跃天数</text>
 <text x="304" y="152" font-size="20" font-weight="600">34</text>
 <text x="304" y="167" font-size="10" fill="#59636e">单日最高</text>
