@@ -7,7 +7,7 @@
 <p>关注大模型应用、RAG 知识库与 Agent / MCP。<br>
 也喜欢全栈开发、Linux 与系统虚拟化、嵌入式 / 物联网，以及实用的效率工具。</p>
 
-<p><a href="mailto:keibunmao@gmail.com">📫 keibunmao@gmail.com</a></p>
+<p><a href="mailto:keibunmao@gmail.com">📫 hoyukimao@gmail.com</a></p>
 
 <h2>Contribution Calendar</h2>
 
