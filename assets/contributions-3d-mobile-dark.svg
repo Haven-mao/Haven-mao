@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="540" viewBox="0 0 280 270" role="img" aria-labelledby="calendar-title calendar-description">
 <title id="calendar-title">Haven-mao 的近半年三维贡献日历</title>
-<desc id="calendar-description">2026-06-21 至 2026-12-21，126 次贡献。每根柱子表示一天，柱高与贡献数成正比。</desc>
-<metadata>{&quot;user&quot;: &quot;Haven-mao&quot;, &quot;source&quot;: &quot;https://github.com/users/Haven-mao/contributions&quot;, &quot;from&quot;: &quot;2026-06-21&quot;, &quot;to&quot;: &quot;2026-12-21&quot;, &quot;days&quot;: 184, &quot;contributions&quot;: 126, &quot;active_days&quot;: 53, &quot;max_in_a_day&quot;: 14}</metadata>
+<desc id="calendar-description">2026-06-21 至 2026-12-22，637 次贡献。每根柱子表示一天，柱高与贡献数成正比。</desc>
+<metadata>{&quot;user&quot;: &quot;Haven-mao&quot;, &quot;source&quot;: &quot;https://github.com/users/Haven-mao/contributions&quot;, &quot;from&quot;: &quot;2026-06-21&quot;, &quot;to&quot;: &quot;2026-12-22&quot;, &quot;days&quot;: 185, &quot;contributions&quot;: 637, &quot;active_days&quot;: 127, &quot;max_in_a_day&quot;: 31}</metadata>
 <rect width="280" height="270" fill="#0d1117"/>
 <defs><filter id="left-shade"><feComponentTransfer><feFuncR type="linear" slope="0.6"/><feFuncG type="linear" slope="0.6"/><feFuncB type="linear" slope="0.6"/></feComponentTransfer></filter>
 <filter id="right-shade"><feComponentTransfer><feFuncR type="linear" slope="0.2"/><feFuncG type="linear" slope="0.2"/><feFuncB type="linear" slope="0.2"/></feComponentTransfer></filter></defs>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif" fill="#f0f6fc">
 <text x="16" y="20" font-size="14" font-weight="600">Haven-mao</text>
-<text x="16" y="40" font-size="12" fill="#9198a1">2026-06-21 至 2026-12-21</text>
+<text x="16" y="40" font-size="12" fill="#9198a1">2026-06-21 至 2026-12-22</text>
 </g><g transform="translate(18 62) scale(3.8) translate(12 0)">
 <g transform="translate(0.00 0)">
 <g data-date="2026-06-21" data-count="0" transform="translate(-0.00 6.000)">
@@ -28,11 +28,11 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-06-24" data-count="0" transform="translate(-5.10 9.000)">
-<title>2026-06-24: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-06-24" data-count="2" transform="translate(-5.10 8.613)">
+<title>2026-06-24: 2 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
 <g data-date="2026-06-25" data-count="0" transform="translate(-6.80 10.000)">
 <title>2026-06-25: 0 contributions</title>
@@ -46,11 +46,11 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-06-27" data-count="0" transform="translate(-10.20 12.000)">
-<title>2026-06-27: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-06-27" data-count="1" transform="translate(-10.20 11.806)">
+<title>2026-06-27: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
 </g>
 <g transform="translate(1.70 1)">
@@ -90,11 +90,11 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-07-04" data-count="1" transform="translate(-10.20 11.571)">
+<g data-date="2026-07-04" data-count="1" transform="translate(-10.20 11.806)">
 <title>2026-07-04: 1 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
 </g>
 <g transform="translate(3.40 2)">
@@ -110,55 +110,55 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-07-07" data-count="0" transform="translate(-3.40 8.000)">
-<title>2026-07-07: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-07" data-count="1" transform="translate(-3.40 7.806)">
+<title>2026-07-07: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-07-08" data-count="0" transform="translate(-5.10 9.000)">
-<title>2026-07-08: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-08" data-count="1" transform="translate(-5.10 8.806)">
+<title>2026-07-08: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-07-09" data-count="0" transform="translate(-6.80 10.000)">
-<title>2026-07-09: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-09" data-count="5" transform="translate(-6.80 9.032)">
+<title>2026-07-09: 5 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.968 L0 1.968 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.968 L1.7 2.968 Z"/>
 </g>
-<g data-date="2026-07-10" data-count="0" transform="translate(-8.50 11.000)">
-<title>2026-07-10: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-10" data-count="4" transform="translate(-8.50 10.226)">
+<title>2026-07-10: 4 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.774 L0 1.774 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.774 L1.7 2.774 Z"/>
 </g>
-<g data-date="2026-07-11" data-count="0" transform="translate(-10.20 12.000)">
-<title>2026-07-11: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-11" data-count="8" transform="translate(-10.20 10.452)">
+<title>2026-07-11: 8 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.548 L0 2.548 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.548 L1.7 3.548 Z"/>
 </g>
 </g>
 <g transform="translate(5.10 3)">
-<g data-date="2026-07-12" data-count="0" transform="translate(-0.00 6.000)">
-<title>2026-07-12: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-12" data-count="6" transform="translate(-0.00 4.839)">
+<title>2026-07-12: 6 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.161 L0 2.161 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.161 L1.7 3.161 Z"/>
 </g>
-<g data-date="2026-07-13" data-count="0" transform="translate(-1.70 7.000)">
-<title>2026-07-13: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-13" data-count="2" transform="translate(-1.70 6.613)">
+<title>2026-07-13: 2 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
-<g data-date="2026-07-14" data-count="0" transform="translate(-3.40 8.000)">
-<title>2026-07-14: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-14" data-count="15" transform="translate(-3.40 5.097)">
+<title>2026-07-14: 15 contributions</title>
+<path fill="#26a641" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#26a641" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 4.903 L0 3.903 Z"/>
+<path fill="#26a641" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 3.903 L1.7 4.903 Z"/>
 </g>
 <g data-date="2026-07-15" data-count="0" transform="translate(-5.10 9.000)">
 <title>2026-07-15: 0 contributions</title>
@@ -166,11 +166,11 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-07-16" data-count="0" transform="translate(-6.80 10.000)">
-<title>2026-07-16: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-16" data-count="5" transform="translate(-6.80 9.032)">
+<title>2026-07-16: 5 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.968 L0 1.968 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.968 L1.7 2.968 Z"/>
 </g>
 <g data-date="2026-07-17" data-count="0" transform="translate(-8.50 11.000)">
 <title>2026-07-17: 0 contributions</title>
@@ -192,85 +192,85 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-07-20" data-count="0" transform="translate(-1.70 7.000)">
-<title>2026-07-20: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-20" data-count="1" transform="translate(-1.70 6.806)">
+<title>2026-07-20: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-07-21" data-count="0" transform="translate(-3.40 8.000)">
-<title>2026-07-21: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-21" data-count="1" transform="translate(-3.40 7.806)">
+<title>2026-07-21: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-07-22" data-count="0" transform="translate(-5.10 9.000)">
-<title>2026-07-22: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-22" data-count="3" transform="translate(-5.10 8.419)">
+<title>2026-07-22: 3 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.581 L0 1.581 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.581 L1.7 2.581 Z"/>
 </g>
-<g data-date="2026-07-23" data-count="0" transform="translate(-6.80 10.000)">
-<title>2026-07-23: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-23" data-count="1" transform="translate(-6.80 9.806)">
+<title>2026-07-23: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-07-24" data-count="0" transform="translate(-8.50 11.000)">
-<title>2026-07-24: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-24" data-count="2" transform="translate(-8.50 10.613)">
+<title>2026-07-24: 2 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
-<g data-date="2026-07-25" data-count="0" transform="translate(-10.20 12.000)">
-<title>2026-07-25: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-25" data-count="6" transform="translate(-10.20 10.839)">
+<title>2026-07-25: 6 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.161 L0 2.161 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.161 L1.7 3.161 Z"/>
 </g>
 </g>
 <g transform="translate(8.50 5)">
-<g data-date="2026-07-26" data-count="0" transform="translate(-0.00 6.000)">
-<title>2026-07-26: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-26" data-count="2" transform="translate(-0.00 5.613)">
+<title>2026-07-26: 2 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
-<g data-date="2026-07-27" data-count="0" transform="translate(-1.70 7.000)">
-<title>2026-07-27: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-27" data-count="6" transform="translate(-1.70 5.839)">
+<title>2026-07-27: 6 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.161 L0 2.161 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.161 L1.7 3.161 Z"/>
 </g>
-<g data-date="2026-07-28" data-count="2" transform="translate(-3.40 7.143)">
+<g data-date="2026-07-28" data-count="2" transform="translate(-3.40 7.613)">
 <title>2026-07-28: 2 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.857 L0 1.857 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.857 L1.7 2.857 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
-<g data-date="2026-07-29" data-count="0" transform="translate(-5.10 9.000)">
-<title>2026-07-29: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-29" data-count="12" transform="translate(-5.10 6.677)">
+<title>2026-07-29: 12 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 4.323 L0 3.323 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 3.323 L1.7 4.323 Z"/>
 </g>
-<g data-date="2026-07-30" data-count="0" transform="translate(-6.80 10.000)">
-<title>2026-07-30: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-07-30" data-count="7" transform="translate(-6.80 8.645)">
+<title>2026-07-30: 7 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.355 L0 2.355 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.355 L1.7 3.355 Z"/>
 </g>
-<g data-date="2026-07-31" data-count="1" transform="translate(-8.50 10.571)">
-<title>2026-07-31: 1 contributions</title>
+<g data-date="2026-07-31" data-count="10" transform="translate(-8.50 9.065)">
+<title>2026-07-31: 10 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.935 L0 2.935 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.935 L1.7 3.935 Z"/>
+</g>
+<g data-date="2026-08-01" data-count="6" transform="translate(-10.20 10.839)">
+<title>2026-08-01: 6 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
-</g>
-<g data-date="2026-08-01" data-count="0" transform="translate(-10.20 12.000)">
-<title>2026-08-01: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.161 L0 2.161 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.161 L1.7 3.161 Z"/>
 </g>
 </g>
 <g transform="translate(10.20 6)">
@@ -280,29 +280,29 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-08-03" data-count="0" transform="translate(-1.70 7.000)">
-<title>2026-08-03: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-08-03" data-count="3" transform="translate(-1.70 6.419)">
+<title>2026-08-03: 3 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.581 L0 1.581 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.581 L1.7 2.581 Z"/>
 </g>
-<g data-date="2026-08-04" data-count="0" transform="translate(-3.40 8.000)">
-<title>2026-08-04: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-08-04" data-count="2" transform="translate(-3.40 7.613)">
+<title>2026-08-04: 2 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
-<g data-date="2026-08-05" data-count="0" transform="translate(-5.10 9.000)">
-<title>2026-08-05: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-08-05" data-count="9" transform="translate(-5.10 7.258)">
+<title>2026-08-05: 9 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.742 L0 2.742 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.742 L1.7 3.742 Z"/>
 </g>
-<g data-date="2026-08-06" data-count="0" transform="translate(-6.80 10.000)">
-<title>2026-08-06: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-08-06" data-count="1" transform="translate(-6.80 9.806)">
+<title>2026-08-06: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
 <g data-date="2026-08-07" data-count="0" transform="translate(-8.50 11.000)">
 <title>2026-08-07: 0 contributions</title>
@@ -324,11 +324,11 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-08-10" data-count="8" transform="translate(-1.70 3.571)">
-<title>2026-08-10: 8 contributions</title>
-<path fill="#26a641" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#26a641" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 5.429 L0 4.429 Z"/>
-<path fill="#26a641" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 4.429 L1.7 5.429 Z"/>
+<g data-date="2026-08-10" data-count="11" transform="translate(-1.70 4.871)">
+<title>2026-08-10: 11 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 4.129 L0 3.129 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 3.129 L1.7 4.129 Z"/>
 </g>
 <g data-date="2026-08-11" data-count="0" transform="translate(-3.40 8.000)">
 <title>2026-08-11: 0 contributions</title>
@@ -336,29 +336,29 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-08-12" data-count="1" transform="translate(-5.10 8.571)">
+<g data-date="2026-08-12" data-count="1" transform="translate(-5.10 8.806)">
 <title>2026-08-12: 1 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-08-13" data-count="0" transform="translate(-6.80 10.000)">
-<title>2026-08-13: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-08-13" data-count="8" transform="translate(-6.80 8.452)">
+<title>2026-08-13: 8 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.548 L0 2.548 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.548 L1.7 3.548 Z"/>
 </g>
-<g data-date="2026-08-14" data-count="0" transform="translate(-8.50 11.000)">
-<title>2026-08-14: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-08-14" data-count="1" transform="translate(-8.50 10.806)">
+<title>2026-08-14: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-08-15" data-count="0" transform="translate(-10.20 12.000)">
-<title>2026-08-15: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-08-15" data-count="2" transform="translate(-10.20 11.613)">
+<title>2026-08-15: 2 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
 </g>
 <g transform="translate(13.60 8)">
@@ -374,29 +374,29 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-08-18" data-count="3" transform="translate(-3.40 6.714)">
-<title>2026-08-18: 3 contributions</title>
+<g data-date="2026-08-18" data-count="7" transform="translate(-3.40 6.645)">
+<title>2026-08-18: 7 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.355 L0 2.355 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.355 L1.7 3.355 Z"/>
+</g>
+<g data-date="2026-08-19" data-count="6" transform="translate(-5.10 7.839)">
+<title>2026-08-19: 6 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.286 L0 2.286 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.286 L1.7 3.286 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.161 L0 2.161 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.161 L1.7 3.161 Z"/>
 </g>
-<g data-date="2026-08-19" data-count="0" transform="translate(-5.10 9.000)">
-<title>2026-08-19: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-08-20" data-count="6" transform="translate(-6.80 8.839)">
+<title>2026-08-20: 6 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.161 L0 2.161 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.161 L1.7 3.161 Z"/>
 </g>
-<g data-date="2026-08-20" data-count="0" transform="translate(-6.80 10.000)">
-<title>2026-08-20: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
-</g>
-<g data-date="2026-08-21" data-count="0" transform="translate(-8.50 11.000)">
-<title>2026-08-21: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-08-21" data-count="8" transform="translate(-8.50 9.452)">
+<title>2026-08-21: 8 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.548 L0 2.548 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.548 L1.7 3.548 Z"/>
 </g>
 <g data-date="2026-08-22" data-count="0" transform="translate(-10.20 12.000)">
 <title>2026-08-22: 0 contributions</title>
@@ -412,17 +412,17 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-08-24" data-count="1" transform="translate(-1.70 6.571)">
-<title>2026-08-24: 1 contributions</title>
+<g data-date="2026-08-24" data-count="5" transform="translate(-1.70 6.032)">
+<title>2026-08-24: 5 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.968 L0 1.968 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.968 L1.7 2.968 Z"/>
 </g>
-<g data-date="2026-08-25" data-count="0" transform="translate(-3.40 8.000)">
-<title>2026-08-25: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-08-25" data-count="1" transform="translate(-3.40 7.806)">
+<title>2026-08-25: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
 <g data-date="2026-08-26" data-count="0" transform="translate(-5.10 9.000)">
 <title>2026-08-26: 0 contributions</title>
@@ -430,17 +430,17 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-08-27" data-count="1" transform="translate(-6.80 9.571)">
-<title>2026-08-27: 1 contributions</title>
+<g data-date="2026-08-27" data-count="4" transform="translate(-6.80 9.226)">
+<title>2026-08-27: 4 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.774 L0 1.774 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.774 L1.7 2.774 Z"/>
 </g>
-<g data-date="2026-08-28" data-count="0" transform="translate(-8.50 11.000)">
-<title>2026-08-28: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-08-28" data-count="14" transform="translate(-8.50 8.290)">
+<title>2026-08-28: 14 contributions</title>
+<path fill="#26a641" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#26a641" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 4.710 L0 3.710 Z"/>
+<path fill="#26a641" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 3.710 L1.7 4.710 Z"/>
 </g>
 <g data-date="2026-08-29" data-count="0" transform="translate(-10.20 12.000)">
 <title>2026-08-29: 0 contributions</title>
@@ -456,35 +456,35 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-08-31" data-count="1" transform="translate(-1.70 6.571)">
+<g data-date="2026-08-31" data-count="1" transform="translate(-1.70 6.806)">
 <title>2026-08-31: 1 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-09-01" data-count="0" transform="translate(-3.40 8.000)">
-<title>2026-09-01: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-09-01" data-count="6" transform="translate(-3.40 6.839)">
+<title>2026-09-01: 6 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.161 L0 2.161 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.161 L1.7 3.161 Z"/>
 </g>
-<g data-date="2026-09-02" data-count="0" transform="translate(-5.10 9.000)">
-<title>2026-09-02: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-09-02" data-count="2" transform="translate(-5.10 8.613)">
+<title>2026-09-02: 2 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
-<g data-date="2026-09-03" data-count="0" transform="translate(-6.80 10.000)">
-<title>2026-09-03: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-09-03" data-count="4" transform="translate(-6.80 9.226)">
+<title>2026-09-03: 4 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.774 L0 1.774 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.774 L1.7 2.774 Z"/>
 </g>
-<g data-date="2026-09-04" data-count="3" transform="translate(-8.50 9.714)">
+<g data-date="2026-09-04" data-count="3" transform="translate(-8.50 10.419)">
 <title>2026-09-04: 3 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.286 L0 2.286 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.286 L1.7 3.286 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.581 L0 1.581 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.581 L1.7 2.581 Z"/>
 </g>
 <g data-date="2026-09-05" data-count="0" transform="translate(-10.20 12.000)">
 <title>2026-09-05: 0 contributions</title>
@@ -500,11 +500,11 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-09-07" data-count="1" transform="translate(-1.70 6.571)">
-<title>2026-09-07: 1 contributions</title>
+<g data-date="2026-09-07" data-count="3" transform="translate(-1.70 6.419)">
+<title>2026-09-07: 3 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.581 L0 1.581 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.581 L1.7 2.581 Z"/>
 </g>
 <g data-date="2026-09-08" data-count="0" transform="translate(-3.40 8.000)">
 <title>2026-09-08: 0 contributions</title>
@@ -512,11 +512,11 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-09-09" data-count="0" transform="translate(-5.10 9.000)">
-<title>2026-09-09: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-09-09" data-count="2" transform="translate(-5.10 8.613)">
+<title>2026-09-09: 2 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
 <g data-date="2026-09-10" data-count="0" transform="translate(-6.80 10.000)">
 <title>2026-09-10: 0 contributions</title>
@@ -524,11 +524,11 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-09-11" data-count="0" transform="translate(-8.50 11.000)">
-<title>2026-09-11: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-09-11" data-count="1" transform="translate(-8.50 10.806)">
+<title>2026-09-11: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
 <g data-date="2026-09-12" data-count="0" transform="translate(-10.20 12.000)">
 <title>2026-09-12: 0 contributions</title>
@@ -544,11 +544,11 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-09-14" data-count="0" transform="translate(-1.70 7.000)">
-<title>2026-09-14: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-09-14" data-count="1" transform="translate(-1.70 6.806)">
+<title>2026-09-14: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
 <g data-date="2026-09-15" data-count="0" transform="translate(-3.40 8.000)">
 <title>2026-09-15: 0 contributions</title>
@@ -562,23 +562,23 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-09-17" data-count="1" transform="translate(-6.80 9.571)">
-<title>2026-09-17: 1 contributions</title>
+<g data-date="2026-09-17" data-count="6" transform="translate(-6.80 8.839)">
+<title>2026-09-17: 6 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.161 L0 2.161 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.161 L1.7 3.161 Z"/>
 </g>
-<g data-date="2026-09-18" data-count="1" transform="translate(-8.50 10.571)">
-<title>2026-09-18: 1 contributions</title>
+<g data-date="2026-09-18" data-count="4" transform="translate(-8.50 10.226)">
+<title>2026-09-18: 4 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.774 L0 1.774 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.774 L1.7 2.774 Z"/>
 </g>
-<g data-date="2026-09-19" data-count="1" transform="translate(-10.20 11.571)">
+<g data-date="2026-09-19" data-count="1" transform="translate(-10.20 11.806)">
 <title>2026-09-19: 1 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
 </g>
 <g transform="translate(22.10 13)">
@@ -588,105 +588,105 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-09-21" data-count="1" transform="translate(-1.70 6.571)">
-<title>2026-09-21: 1 contributions</title>
+<g data-date="2026-09-21" data-count="6" transform="translate(-1.70 5.839)">
+<title>2026-09-21: 6 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.161 L0 2.161 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.161 L1.7 3.161 Z"/>
 </g>
-<g data-date="2026-09-22" data-count="0" transform="translate(-3.40 8.000)">
-<title>2026-09-22: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
-</g>
-<g data-date="2026-09-23" data-count="0" transform="translate(-5.10 9.000)">
-<title>2026-09-23: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
-</g>
-<g data-date="2026-09-24" data-count="0" transform="translate(-6.80 10.000)">
-<title>2026-09-24: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
-</g>
-<g data-date="2026-09-25" data-count="1" transform="translate(-8.50 10.571)">
-<title>2026-09-25: 1 contributions</title>
+<g data-date="2026-09-22" data-count="1" transform="translate(-3.40 7.806)">
+<title>2026-09-22: 1 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-09-26" data-count="0" transform="translate(-10.20 12.000)">
-<title>2026-09-26: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-09-23" data-count="2" transform="translate(-5.10 8.613)">
+<title>2026-09-23: 2 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
+</g>
+<g data-date="2026-09-24" data-count="4" transform="translate(-6.80 9.226)">
+<title>2026-09-24: 4 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.774 L0 1.774 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.774 L1.7 2.774 Z"/>
+</g>
+<g data-date="2026-09-25" data-count="11" transform="translate(-8.50 8.871)">
+<title>2026-09-25: 11 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 4.129 L0 3.129 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 3.129 L1.7 4.129 Z"/>
+</g>
+<g data-date="2026-09-26" data-count="11" transform="translate(-10.20 9.871)">
+<title>2026-09-26: 11 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 4.129 L0 3.129 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 3.129 L1.7 4.129 Z"/>
 </g>
 </g>
 <g transform="translate(23.80 14)">
-<g data-date="2026-09-27" data-count="1" transform="translate(-0.00 5.571)">
-<title>2026-09-27: 1 contributions</title>
+<g data-date="2026-09-27" data-count="10" transform="translate(-0.00 4.065)">
+<title>2026-09-27: 10 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.935 L0 2.935 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.935 L1.7 3.935 Z"/>
+</g>
+<g data-date="2026-09-28" data-count="9" transform="translate(-1.70 5.258)">
+<title>2026-09-28: 9 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.742 L0 2.742 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.742 L1.7 3.742 Z"/>
+</g>
+<g data-date="2026-09-29" data-count="13" transform="translate(-3.40 5.484)">
+<title>2026-09-29: 13 contributions</title>
+<path fill="#26a641" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#26a641" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 4.516 L0 3.516 Z"/>
+<path fill="#26a641" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 3.516 L1.7 4.516 Z"/>
+</g>
+<g data-date="2026-09-30" data-count="6" transform="translate(-5.10 7.839)">
+<title>2026-09-30: 6 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.161 L0 2.161 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.161 L1.7 3.161 Z"/>
 </g>
-<g data-date="2026-09-28" data-count="1" transform="translate(-1.70 6.571)">
-<title>2026-09-28: 1 contributions</title>
+<g data-date="2026-10-01" data-count="1" transform="translate(-6.80 9.806)">
+<title>2026-10-01: 1 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-09-29" data-count="1" transform="translate(-3.40 7.571)">
-<title>2026-09-29: 1 contributions</title>
+<g data-date="2026-10-02" data-count="4" transform="translate(-8.50 10.226)">
+<title>2026-10-02: 4 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.774 L0 1.774 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.774 L1.7 2.774 Z"/>
 </g>
-<g data-date="2026-09-30" data-count="0" transform="translate(-5.10 9.000)">
-<title>2026-09-30: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
-</g>
-<g data-date="2026-10-01" data-count="0" transform="translate(-6.80 10.000)">
-<title>2026-10-01: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
-</g>
-<g data-date="2026-10-02" data-count="2" transform="translate(-8.50 10.143)">
-<title>2026-10-02: 2 contributions</title>
-<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.857 L0 1.857 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.857 L1.7 2.857 Z"/>
-</g>
-<g data-date="2026-10-03" data-count="0" transform="translate(-10.20 12.000)">
-<title>2026-10-03: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-10-03" data-count="8" transform="translate(-10.20 10.452)">
+<title>2026-10-03: 8 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.548 L0 2.548 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.548 L1.7 3.548 Z"/>
 </g>
 </g>
 <g transform="translate(25.50 15)">
-<g data-date="2026-10-04" data-count="1" transform="translate(-0.00 5.571)">
-<title>2026-10-04: 1 contributions</title>
-<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<g data-date="2026-10-04" data-count="11" transform="translate(-0.00 3.871)">
+<title>2026-10-04: 11 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 4.129 L0 3.129 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 3.129 L1.7 4.129 Z"/>
 </g>
-<g data-date="2026-10-05" data-count="1" transform="translate(-1.70 6.571)">
-<title>2026-10-05: 1 contributions</title>
-<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<g data-date="2026-10-05" data-count="9" transform="translate(-1.70 5.258)">
+<title>2026-10-05: 9 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.742 L0 2.742 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.742 L1.7 3.742 Z"/>
 </g>
-<g data-date="2026-10-06" data-count="0" transform="translate(-3.40 8.000)">
-<title>2026-10-06: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-10-06" data-count="4" transform="translate(-3.40 7.226)">
+<title>2026-10-06: 4 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.774 L0 1.774 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.774 L1.7 2.774 Z"/>
 </g>
 <g data-date="2026-10-07" data-count="0" transform="translate(-5.10 9.000)">
 <title>2026-10-07: 0 contributions</title>
@@ -694,87 +694,87 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-10-08" data-count="0" transform="translate(-6.80 10.000)">
-<title>2026-10-08: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-10-08" data-count="1" transform="translate(-6.80 9.806)">
+<title>2026-10-08: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-10-09" data-count="0" transform="translate(-8.50 11.000)">
-<title>2026-10-09: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-10-09" data-count="7" transform="translate(-8.50 9.645)">
+<title>2026-10-09: 7 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.355 L0 2.355 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.355 L1.7 3.355 Z"/>
 </g>
-<g data-date="2026-10-10" data-count="0" transform="translate(-10.20 12.000)">
-<title>2026-10-10: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-10-10" data-count="1" transform="translate(-10.20 11.806)">
+<title>2026-10-10: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
 </g>
 <g transform="translate(27.20 16)">
-<g data-date="2026-10-11" data-count="1" transform="translate(-0.00 5.571)">
-<title>2026-10-11: 1 contributions</title>
+<g data-date="2026-10-11" data-count="2" transform="translate(-0.00 5.613)">
+<title>2026-10-11: 2 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
-<g data-date="2026-10-12" data-count="5" transform="translate(-1.70 4.857)">
-<title>2026-10-12: 5 contributions</title>
-<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 4.143 L0 3.143 Z"/>
-<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 3.143 L1.7 4.143 Z"/>
+<g data-date="2026-10-12" data-count="6" transform="translate(-1.70 5.839)">
+<title>2026-10-12: 6 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.161 L0 2.161 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.161 L1.7 3.161 Z"/>
 </g>
-<g data-date="2026-10-13" data-count="0" transform="translate(-3.40 8.000)">
-<title>2026-10-13: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-10-13" data-count="1" transform="translate(-3.40 7.806)">
+<title>2026-10-13: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-10-14" data-count="2" transform="translate(-5.10 8.143)">
+<g data-date="2026-10-14" data-count="2" transform="translate(-5.10 8.613)">
 <title>2026-10-14: 2 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.857 L0 1.857 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.857 L1.7 2.857 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
-<g data-date="2026-10-15" data-count="0" transform="translate(-6.80 10.000)">
-<title>2026-10-15: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
-</g>
-<g data-date="2026-10-16" data-count="2" transform="translate(-8.50 10.143)">
-<title>2026-10-16: 2 contributions</title>
+<g data-date="2026-10-15" data-count="1" transform="translate(-6.80 9.806)">
+<title>2026-10-15: 1 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.857 L0 1.857 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.857 L1.7 2.857 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-10-17" data-count="1" transform="translate(-10.20 11.571)">
-<title>2026-10-17: 1 contributions</title>
+<g data-date="2026-10-16" data-count="4" transform="translate(-8.50 10.226)">
+<title>2026-10-16: 4 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.774 L0 1.774 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.774 L1.7 2.774 Z"/>
+</g>
+<g data-date="2026-10-17" data-count="8" transform="translate(-10.20 10.452)">
+<title>2026-10-17: 8 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.548 L0 2.548 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.548 L1.7 3.548 Z"/>
 </g>
 </g>
 <g transform="translate(28.90 17)">
-<g data-date="2026-10-18" data-count="0" transform="translate(-0.00 6.000)">
-<title>2026-10-18: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
-</g>
-<g data-date="2026-10-19" data-count="2" transform="translate(-1.70 6.143)">
-<title>2026-10-19: 2 contributions</title>
+<g data-date="2026-10-18" data-count="6" transform="translate(-0.00 4.839)">
+<title>2026-10-18: 6 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.857 L0 1.857 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.857 L1.7 2.857 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.161 L0 2.161 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.161 L1.7 3.161 Z"/>
 </g>
-<g data-date="2026-10-20" data-count="0" transform="translate(-3.40 8.000)">
-<title>2026-10-20: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-10-19" data-count="4" transform="translate(-1.70 6.226)">
+<title>2026-10-19: 4 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.774 L0 1.774 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.774 L1.7 2.774 Z"/>
+</g>
+<g data-date="2026-10-20" data-count="2" transform="translate(-3.40 7.613)">
+<title>2026-10-20: 2 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
 <g data-date="2026-10-21" data-count="0" transform="translate(-5.10 9.000)">
 <title>2026-10-21: 0 contributions</title>
@@ -782,11 +782,11 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-10-22" data-count="0" transform="translate(-6.80 10.000)">
-<title>2026-10-22: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-10-22" data-count="1" transform="translate(-6.80 9.806)">
+<title>2026-10-22: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
 <g data-date="2026-10-23" data-count="0" transform="translate(-8.50 11.000)">
 <title>2026-10-23: 0 contributions</title>
@@ -808,41 +808,41 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-10-26" data-count="0" transform="translate(-1.70 7.000)">
-<title>2026-10-26: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
-</g>
-<g data-date="2026-10-27" data-count="0" transform="translate(-3.40 8.000)">
-<title>2026-10-27: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
-</g>
-<g data-date="2026-10-28" data-count="0" transform="translate(-5.10 9.000)">
-<title>2026-10-28: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
-</g>
-<g data-date="2026-10-29" data-count="14" transform="translate(-6.80 4.000)">
-<title>2026-10-29: 14 contributions</title>
-<path fill="#39d353" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#39d353" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 8.000 L0 7.000 Z"/>
-<path fill="#39d353" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 7.000 L1.7 8.000 Z"/>
-</g>
-<g data-date="2026-10-30" data-count="2" transform="translate(-8.50 10.143)">
-<title>2026-10-30: 2 contributions</title>
+<g data-date="2026-10-26" data-count="2" transform="translate(-1.70 6.613)">
+<title>2026-10-26: 2 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.857 L0 1.857 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.857 L1.7 2.857 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
-<g data-date="2026-10-31" data-count="6" transform="translate(-10.20 9.429)">
-<title>2026-10-31: 6 contributions</title>
-<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 4.571 L0 3.571 Z"/>
-<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 3.571 L1.7 4.571 Z"/>
+<g data-date="2026-10-27" data-count="1" transform="translate(-3.40 7.806)">
+<title>2026-10-27: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
+</g>
+<g data-date="2026-10-28" data-count="2" transform="translate(-5.10 8.613)">
+<title>2026-10-28: 2 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
+</g>
+<g data-date="2026-10-29" data-count="16" transform="translate(-6.80 6.903)">
+<title>2026-10-29: 16 contributions</title>
+<path fill="#26a641" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#26a641" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 5.097 L0 4.097 Z"/>
+<path fill="#26a641" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 4.097 L1.7 5.097 Z"/>
+</g>
+<g data-date="2026-10-30" data-count="3" transform="translate(-8.50 10.419)">
+<title>2026-10-30: 3 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.581 L0 1.581 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.581 L1.7 2.581 Z"/>
+</g>
+<g data-date="2026-10-31" data-count="13" transform="translate(-10.20 9.484)">
+<title>2026-10-31: 13 contributions</title>
+<path fill="#26a641" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#26a641" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 4.516 L0 3.516 Z"/>
+<path fill="#26a641" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 3.516 L1.7 4.516 Z"/>
 </g>
 </g>
 <g transform="translate(32.30 19)">
@@ -852,17 +852,17 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-11-02" data-count="7" transform="translate(-1.70 4.000)">
-<title>2026-11-02: 7 contributions</title>
+<g data-date="2026-11-02" data-count="11" transform="translate(-1.70 4.871)">
+<title>2026-11-02: 11 contributions</title>
 <path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 5.000 L0 4.000 Z"/>
-<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 4.000 L1.7 5.000 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 4.129 L0 3.129 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 3.129 L1.7 4.129 Z"/>
 </g>
-<g data-date="2026-11-03" data-count="11" transform="translate(-3.40 3.286)">
-<title>2026-11-03: 11 contributions</title>
-<path fill="#26a641" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#26a641" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 6.714 L0 5.714 Z"/>
-<path fill="#26a641" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 5.714 L1.7 6.714 Z"/>
+<g data-date="2026-11-03" data-count="31" transform="translate(-3.40 2.000)">
+<title>2026-11-03: 31 contributions</title>
+<path fill="#39d353" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#39d353" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 8.000 L0 7.000 Z"/>
+<path fill="#39d353" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 7.000 L1.7 8.000 Z"/>
 </g>
 <g data-date="2026-11-04" data-count="0" transform="translate(-5.10 9.000)">
 <title>2026-11-04: 0 contributions</title>
@@ -870,17 +870,17 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-11-05" data-count="2" transform="translate(-6.80 9.143)">
-<title>2026-11-05: 2 contributions</title>
+<g data-date="2026-11-05" data-count="3" transform="translate(-6.80 9.419)">
+<title>2026-11-05: 3 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.857 L0 1.857 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.857 L1.7 2.857 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.581 L0 1.581 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.581 L1.7 2.581 Z"/>
 </g>
-<g data-date="2026-11-06" data-count="2" transform="translate(-8.50 10.143)">
-<title>2026-11-06: 2 contributions</title>
+<g data-date="2026-11-06" data-count="3" transform="translate(-8.50 10.419)">
+<title>2026-11-06: 3 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.857 L0 1.857 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.857 L1.7 2.857 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.581 L0 1.581 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.581 L1.7 2.581 Z"/>
 </g>
 <g data-date="2026-11-07" data-count="0" transform="translate(-10.20 12.000)">
 <title>2026-11-07: 0 contributions</title>
@@ -890,47 +890,47 @@
 </g>
 </g>
 <g transform="translate(34.00 20)">
-<g data-date="2026-11-08" data-count="1" transform="translate(-0.00 5.571)">
+<g data-date="2026-11-08" data-count="1" transform="translate(-0.00 5.806)">
 <title>2026-11-08: 1 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-11-09" data-count="1" transform="translate(-1.70 6.571)">
-<title>2026-11-09: 1 contributions</title>
+<g data-date="2026-11-09" data-count="8" transform="translate(-1.70 5.452)">
+<title>2026-11-09: 8 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.548 L0 2.548 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.548 L1.7 3.548 Z"/>
+</g>
+<g data-date="2026-11-10" data-count="2" transform="translate(-3.40 7.613)">
+<title>2026-11-10: 2 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
-<g data-date="2026-11-10" data-count="1" transform="translate(-3.40 7.571)">
-<title>2026-11-10: 1 contributions</title>
-<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
-</g>
-<g data-date="2026-11-11" data-count="1" transform="translate(-5.10 8.571)">
+<g data-date="2026-11-11" data-count="1" transform="translate(-5.10 8.806)">
 <title>2026-11-11: 1 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-11-12" data-count="2" transform="translate(-6.80 9.143)">
-<title>2026-11-12: 2 contributions</title>
+<g data-date="2026-11-12" data-count="4" transform="translate(-6.80 9.226)">
+<title>2026-11-12: 4 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.857 L0 1.857 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.857 L1.7 2.857 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.774 L0 1.774 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.774 L1.7 2.774 Z"/>
 </g>
-<g data-date="2026-11-13" data-count="0" transform="translate(-8.50 11.000)">
-<title>2026-11-13: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-11-13" data-count="6" transform="translate(-8.50 9.839)">
+<title>2026-11-13: 6 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.161 L0 2.161 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.161 L1.7 3.161 Z"/>
 </g>
-<g data-date="2026-11-14" data-count="0" transform="translate(-10.20 12.000)">
-<title>2026-11-14: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-11-14" data-count="2" transform="translate(-10.20 11.613)">
+<title>2026-11-14: 2 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
 </g>
 <g transform="translate(35.70 21)">
@@ -940,23 +940,23 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-11-16" data-count="1" transform="translate(-1.70 6.571)">
+<g data-date="2026-11-16" data-count="1" transform="translate(-1.70 6.806)">
 <title>2026-11-16: 1 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-11-17" data-count="0" transform="translate(-3.40 8.000)">
-<title>2026-11-17: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
-</g>
-<g data-date="2026-11-18" data-count="3" transform="translate(-5.10 7.714)">
-<title>2026-11-18: 3 contributions</title>
+<g data-date="2026-11-17" data-count="5" transform="translate(-3.40 7.032)">
+<title>2026-11-17: 5 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.286 L0 2.286 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.286 L1.7 3.286 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.968 L0 1.968 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.968 L1.7 2.968 Z"/>
+</g>
+<g data-date="2026-11-18" data-count="17" transform="translate(-5.10 5.710)">
+<title>2026-11-18: 17 contributions</title>
+<path fill="#26a641" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#26a641" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 5.290 L0 4.290 Z"/>
+<path fill="#26a641" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 4.290 L1.7 5.290 Z"/>
 </g>
 <g data-date="2026-11-19" data-count="0" transform="translate(-6.80 10.000)">
 <title>2026-11-19: 0 contributions</title>
@@ -964,17 +964,17 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-11-20" data-count="0" transform="translate(-8.50 11.000)">
-<title>2026-11-20: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-11-20" data-count="2" transform="translate(-8.50 10.613)">
+<title>2026-11-20: 2 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
-<g data-date="2026-11-21" data-count="0" transform="translate(-10.20 12.000)">
-<title>2026-11-21: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-11-21" data-count="2" transform="translate(-10.20 11.613)">
+<title>2026-11-21: 2 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
 </g>
 <g transform="translate(37.40 22)">
@@ -984,35 +984,35 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-11-23" data-count="0" transform="translate(-1.70 7.000)">
-<title>2026-11-23: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
-</g>
-<g data-date="2026-11-24" data-count="1" transform="translate(-3.40 7.571)">
-<title>2026-11-24: 1 contributions</title>
+<g data-date="2026-11-23" data-count="2" transform="translate(-1.70 6.613)">
+<title>2026-11-23: 2 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
-<g data-date="2026-11-25" data-count="0" transform="translate(-5.10 9.000)">
-<title>2026-11-25: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
-</g>
-<g data-date="2026-11-26" data-count="0" transform="translate(-6.80 10.000)">
-<title>2026-11-26: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
-</g>
-<g data-date="2026-11-27" data-count="3" transform="translate(-8.50 9.714)">
-<title>2026-11-27: 3 contributions</title>
+<g data-date="2026-11-24" data-count="2" transform="translate(-3.40 7.613)">
+<title>2026-11-24: 2 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.286 L0 2.286 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.286 L1.7 3.286 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
+</g>
+<g data-date="2026-11-25" data-count="1" transform="translate(-5.10 8.806)">
+<title>2026-11-25: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
+</g>
+<g data-date="2026-11-26" data-count="3" transform="translate(-6.80 9.419)">
+<title>2026-11-26: 3 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.581 L0 1.581 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.581 L1.7 2.581 Z"/>
+</g>
+<g data-date="2026-11-27" data-count="14" transform="translate(-8.50 8.290)">
+<title>2026-11-27: 14 contributions</title>
+<path fill="#26a641" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#26a641" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 4.710 L0 3.710 Z"/>
+<path fill="#26a641" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 3.710 L1.7 4.710 Z"/>
 </g>
 <g data-date="2026-11-28" data-count="0" transform="translate(-10.20 12.000)">
 <title>2026-11-28: 0 contributions</title>
@@ -1022,17 +1022,17 @@
 </g>
 </g>
 <g transform="translate(39.10 23)">
-<g data-date="2026-11-29" data-count="1" transform="translate(-0.00 5.571)">
+<g data-date="2026-11-29" data-count="1" transform="translate(-0.00 5.806)">
 <title>2026-11-29: 1 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-11-30" data-count="1" transform="translate(-1.70 6.571)">
+<g data-date="2026-11-30" data-count="1" transform="translate(-1.70 6.806)">
 <title>2026-11-30: 1 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
 <g data-date="2026-12-01" data-count="0" transform="translate(-3.40 8.000)">
 <title>2026-12-01: 0 contributions</title>
@@ -1040,23 +1040,23 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-12-02" data-count="0" transform="translate(-5.10 9.000)">
-<title>2026-12-02: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-12-02" data-count="3" transform="translate(-5.10 8.419)">
+<title>2026-12-02: 3 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.581 L0 1.581 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.581 L1.7 2.581 Z"/>
 </g>
-<g data-date="2026-12-03" data-count="1" transform="translate(-6.80 9.571)">
+<g data-date="2026-12-03" data-count="1" transform="translate(-6.80 9.806)">
 <title>2026-12-03: 1 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-12-04" data-count="3" transform="translate(-8.50 9.714)">
-<title>2026-12-04: 3 contributions</title>
-<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.286 L0 2.286 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.286 L1.7 3.286 Z"/>
+<g data-date="2026-12-04" data-count="8" transform="translate(-8.50 9.452)">
+<title>2026-12-04: 8 contributions</title>
+<path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.548 L0 2.548 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.548 L1.7 3.548 Z"/>
 </g>
 <g data-date="2026-12-05" data-count="0" transform="translate(-10.20 12.000)">
 <title>2026-12-05: 0 contributions</title>
@@ -1066,23 +1066,23 @@
 </g>
 </g>
 <g transform="translate(40.80 24)">
-<g data-date="2026-12-06" data-count="1" transform="translate(-0.00 5.571)">
+<g data-date="2026-12-06" data-count="1" transform="translate(-0.00 5.806)">
 <title>2026-12-06: 1 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
 </g>
-<g data-date="2026-12-07" data-count="1" transform="translate(-1.70 6.571)">
-<title>2026-12-07: 1 contributions</title>
+<g data-date="2026-12-07" data-count="3" transform="translate(-1.70 6.419)">
+<title>2026-12-07: 3 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.429 L0 1.429 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.429 L1.7 2.429 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.581 L0 1.581 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.581 L1.7 2.581 Z"/>
 </g>
-<g data-date="2026-12-08" data-count="0" transform="translate(-3.40 8.000)">
-<title>2026-12-08: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-12-08" data-count="6" transform="translate(-3.40 6.839)">
+<title>2026-12-08: 6 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.161 L0 2.161 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.161 L1.7 3.161 Z"/>
 </g>
 <g data-date="2026-12-09" data-count="0" transform="translate(-5.10 9.000)">
 <title>2026-12-09: 0 contributions</title>
@@ -1116,11 +1116,11 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-12-14" data-count="0" transform="translate(-1.70 7.000)">
-<title>2026-12-14: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-12-14" data-count="3" transform="translate(-1.70 6.419)">
+<title>2026-12-14: 3 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.581 L0 1.581 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.581 L1.7 2.581 Z"/>
 </g>
 <g data-date="2026-12-15" data-count="0" transform="translate(-3.40 8.000)">
 <title>2026-12-15: 0 contributions</title>
@@ -1128,50 +1128,56 @@
 <path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
 <path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
 </g>
-<g data-date="2026-12-16" data-count="0" transform="translate(-5.10 9.000)">
-<title>2026-12-16: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
-</g>
-<g data-date="2026-12-17" data-count="2" transform="translate(-6.80 9.143)">
-<title>2026-12-17: 2 contributions</title>
+<g data-date="2026-12-16" data-count="2" transform="translate(-5.10 8.613)">
+<title>2026-12-16: 2 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.857 L0 1.857 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.857 L1.7 2.857 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.387 L0 1.387 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.387 L1.7 2.387 Z"/>
 </g>
-<g data-date="2026-12-18" data-count="0" transform="translate(-8.50 11.000)">
-<title>2026-12-18: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-12-17" data-count="20" transform="translate(-6.80 6.129)">
+<title>2026-12-17: 20 contributions</title>
+<path fill="#39d353" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#39d353" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 5.871 L0 4.871 Z"/>
+<path fill="#39d353" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 4.871 L1.7 5.871 Z"/>
 </g>
-<g data-date="2026-12-19" data-count="0" transform="translate(-10.20 12.000)">
-<title>2026-12-19: 0 contributions</title>
-<path fill="#161b22" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#161b22" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.000 L0 1.000 Z"/>
-<path fill="#161b22" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.000 L1.7 2.000 Z"/>
+<g data-date="2026-12-18" data-count="1" transform="translate(-8.50 10.806)">
+<title>2026-12-18: 1 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.194 L0 1.194 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.194 L1.7 2.194 Z"/>
+</g>
+<g data-date="2026-12-19" data-count="6" transform="translate(-10.20 10.839)">
+<title>2026-12-19: 6 contributions</title>
+<path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.161 L0 2.161 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.161 L1.7 3.161 Z"/>
 </g>
 </g>
 <g transform="translate(44.20 26)">
-<g data-date="2026-12-20" data-count="3" transform="translate(-0.00 4.714)">
+<g data-date="2026-12-20" data-count="3" transform="translate(-0.00 5.419)">
 <title>2026-12-20: 3 contributions</title>
 <path fill="#0e4429" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.286 L0 2.286 Z"/>
-<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.286 L1.7 3.286 Z"/>
+<path fill="#0e4429" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 2.581 L0 1.581 Z"/>
+<path fill="#0e4429" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 1.581 L1.7 2.581 Z"/>
 </g>
-<g data-date="2026-12-21" data-count="7" transform="translate(-1.70 4.000)">
+<g data-date="2026-12-21" data-count="7" transform="translate(-1.70 5.645)">
 <title>2026-12-21: 7 contributions</title>
 <path fill="#006d32" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
-<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 5.000 L0 4.000 Z"/>
-<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 4.000 L1.7 5.000 Z"/>
+<path fill="#006d32" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 3.355 L0 2.355 Z"/>
+<path fill="#006d32" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 2.355 L1.7 3.355 Z"/>
+</g>
+<g data-date="2026-12-22" data-count="24" transform="translate(-3.40 3.355)">
+<title>2026-12-22: 24 contributions</title>
+<path fill="#39d353" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>
+<path fill="#39d353" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 6.645 L0 5.645 Z"/>
+<path fill="#39d353" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 5.645 L1.7 6.645 Z"/>
 </g>
 </g>
 </g>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif" fill="#f0f6fc">
-<text x="16" y="238" font-size="12"><tspan font-weight="600">126</tspan> 次贡献</text>
-<text x="105" y="238" font-size="12"><tspan font-weight="600">53</tspan> 活跃日</text>
-<text x="190" y="238" font-size="12"><tspan font-weight="600">14</tspan> 单日最高</text>
+<text x="16" y="238" font-size="12"><tspan font-weight="600">637</tspan> 次贡献</text>
+<text x="105" y="238" font-size="12"><tspan font-weight="600">127</tspan> 活跃日</text>
+<text x="190" y="238" font-size="12"><tspan font-weight="600">31</tspan> 单日最高</text>
 <text x="16" y="264" font-size="11" fill="#9198a1">柱高对应每日贡献数</text>
 <text x="170" y="264" font-size="11" fill="#9198a1">少</text>
 <rect x="190" y="254" width="8" height="10" rx="1" fill="#161b22"/>
