@@ -88,8 +88,8 @@ def render_svg(days: list[dict], login: str, theme: str, mobile: bool = False) -
     width, height = (280, 270) if mobile else (480, 220)
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width * 2}" height="{height * 2}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="calendar-title calendar-description">',
-        f'<title id="calendar-title">{escape(login)} 的近半年三维贡献日历</title>',
-        f'<desc id="calendar-description">{start.isoformat()} 至 {end.isoformat()}，{total} 次贡献。每根柱子表示一天，柱高与贡献数成正比。</desc>',
+        f'<title id="calendar-title">GitHub contributions by {escape(login)} over the past six months</title>',
+        f'<desc id="calendar-description">{total:,} contributions from {start} to {end}. Each bar shows one day. Taller bars indicate more contributions.</desc>',
         f'<metadata>{escape(json.dumps(metadata, ensure_ascii=False))}</metadata>',
         f'<rect width="{width}" height="{height}" fill="{palette["background"]}"/>',
         '<defs><filter id="left-shade"><feComponentTransfer><feFuncR type="linear" slope="0.6"/><feFuncG type="linear" slope="0.6"/><feFuncB type="linear" slope="0.6"/></feComponentTransfer></filter>',
@@ -99,13 +99,13 @@ def render_svg(days: list[dict], login: str, theme: str, mobile: bool = False) -
     if mobile:
         parts.extend([
             f'<text x="16" y="20" font-size="14" font-weight="600">{escape(login)}</text>',
-            f'<text x="16" y="40" font-size="12" fill="{palette["muted"]}">{start.isoformat()} 至 {end.isoformat()}</text>',
+            f'<text x="16" y="40" font-size="12" fill="{palette["muted"]}">{start:%b %d, %Y} – {end:%b %d, %Y}</text>',
             '</g><g transform="translate(18 62) scale(3.8) translate(12 0)">',
         ])
     else:
         parts.extend([
             f'<text x="24" y="24" font-size="12" font-weight="600">{escape(login)}</text>',
-            f'<text x="456" y="24" text-anchor="end" font-size="10" fill="{palette["muted"]}">{start.isoformat()} 至 {end.isoformat()}</text>',
+            f'<text x="456" y="24" text-anchor="end" font-size="10" fill="{palette["muted"]}">{start:%b %d, %Y} – {end:%b %d, %Y}</text>',
             '</g><g transform="translate(10 44) scale(4) translate(12 0)">',
         ])
     for index, week in sorted(weeks.items()):
@@ -117,7 +117,7 @@ def render_svg(days: list[dict], login: str, theme: str, mobile: bool = False) -
             color = palette["days"][day["level"]]
             parts.extend([
                 f'<g data-date="{day["date"]}" data-count="{day["count"]}" transform="translate({row * -1.7:.2f} {row + (1 - ratio) * 6:.3f})">',
-                f'<title>{day["date"]}: {day["count"]} contributions</title>',
+                f'<title>{day["date"]}: {day["count"]} contribution{"" if day["count"] == 1 else "s"}</title>',
                 f'<path fill="{color}" d="M1.7 2 L0 1 L1.7 0 L3.4 1 Z"/>',
                 f'<path fill="{color}" filter="url(#left-shade)" d="M0 1 L1.7 2 L1.7 {2 + height:.3f} L0 {1 + height:.3f} Z"/>',
                 f'<path fill="{color}" filter="url(#right-shade)" d="M1.7 2 L3.4 1 L3.4 {1 + height:.3f} L1.7 {2 + height:.3f} Z"/>',
@@ -127,22 +127,23 @@ def render_svg(days: list[dict], login: str, theme: str, mobile: bool = False) -
     parts.append('</g>')
     parts.append(f'<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif" fill="{palette["text"]}">')
     if mobile:
-        for x, value, label in [(16, total, "次贡献"), (105, active, "活跃日"), (190, peak, "单日最高")]:
-            parts.append(f'<text x="{x}" y="238" font-size="12"><tspan font-weight="600">{value:,}</tspan> {label}</text>')
-        parts.append(f'<text x="16" y="264" font-size="11" fill="{palette["muted"]}">柱高对应每日贡献数</text>')
-        parts.append(f'<text x="170" y="264" font-size="11" fill="{palette["muted"]}">少</text>')
+        for x, value, label in [(53, total, "Contributions"), (140, active, "Active days"), (227, peak, "Daily peak")]:
+            parts.append(f'<text x="{x}" y="222" text-anchor="middle" font-size="14" font-weight="600">{value:,}</text>')
+            parts.append(f'<text x="{x}" y="237" text-anchor="middle" font-size="11" fill="{palette["muted"]}">{label}</text>')
+        parts.append(f'<text x="16" y="260" font-size="11" fill="{palette["muted"]}">Daily contributions</text>')
+        parts.append(f'<text x="176" text-anchor="end" y="260" font-size="11" fill="{palette["muted"]}">Less</text>')
         for index, color in enumerate(palette["days"]):
-            parts.append(f'<rect x="{190 + index * 10}" y="254" width="8" height="10" rx="1" fill="{color}"/>')
-        parts.append(f'<text x="246" y="264" font-size="11" fill="{palette["muted"]}">多</text></g></svg>')
+            parts.append(f'<rect x="{182 + index * 10}" y="250" width="8" height="10" rx="1" fill="{color}"/>')
+        parts.append(f'<text x="236" y="260" font-size="11" fill="{palette["muted"]}">More</text></g></svg>')
         return "\n".join(parts) + "\n"
-    for y, value, label in [(70, total, "区间贡献"), (111, active, "活跃天数"), (152, peak, "单日最高")]:
+    for y, value, label in [(70, total, "Contributions"), (111, active, "Active days"), (152, peak, "Daily peak")]:
         parts.append(f'<text x="304" y="{y}" font-size="20" font-weight="600">{value:,}</text>')
         parts.append(f'<text x="304" y="{y + 15}" font-size="10" fill="{palette["muted"]}">{label}</text>')
-    parts.append(f'<text x="24" y="207" font-size="9" fill="{palette["muted"]}">每根柱子代表一天，柱高对应贡献数</text>')
-    parts.append(f'<text x="370" y="207" font-size="9" fill="{palette["muted"]}">少</text>')
+    parts.append(f'<text x="24" y="207" font-size="9" fill="{palette["muted"]}">Each bar represents one day of activity.</text>')
+    parts.append(f'<text x="366" text-anchor="end" y="207" font-size="9" fill="{palette["muted"]}">Less</text>')
     for index, color in enumerate(palette["days"]):
-        parts.append(f'<rect x="{385 + index * 12}" y="198" width="9" height="9" rx="1" fill="{color}"/>')
-    parts.append(f'<text x="449" y="207" font-size="9" fill="{palette["muted"]}">多</text></g></svg>')
+        parts.append(f'<rect x="{372 + index * 12}" y="198" width="9" height="9" rx="1" fill="{color}"/>')
+    parts.append(f'<text x="435" y="207" font-size="9" fill="{palette["muted"]}">More</text></g></svg>')
     return "\n".join(parts) + "\n"
 
 
