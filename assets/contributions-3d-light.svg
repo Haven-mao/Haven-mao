@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1003" height="612" viewBox="0 0 1003 612" role="img" aria-labelledby="calendar-title calendar-description">
 <title id="calendar-title">Haven-mao’s GitHub contribution city</title>
-<desc id="calendar-description">711 contributions from 2026-07-05 to 2027-01-01. Each lot is one day. Taller buildings mean more contributions. Parks indicate days without contributions.</desc>
-<metadata>{&quot;user&quot;: &quot;Haven-mao&quot;, &quot;source&quot;: &quot;https://github.com/users/Haven-mao/contributions&quot;, &quot;from&quot;: &quot;2026-07-05&quot;, &quot;to&quot;: &quot;2027-01-01&quot;, &quot;days&quot;: 181, &quot;contributions&quot;: 711, &quot;active_days&quot;: 132, &quot;max_in_a_day&quot;: 31}</metadata>
+<desc id="calendar-description">712 contributions from 2026-07-05 to 2027-01-01. Each lot is one day. Taller buildings mean more contributions. Parks indicate days without contributions.</desc>
+<metadata>{&quot;user&quot;: &quot;Haven-mao&quot;, &quot;source&quot;: &quot;https://github.com/users/Haven-mao/contributions&quot;, &quot;from&quot;: &quot;2026-07-05&quot;, &quot;to&quot;: &quot;2027-01-01&quot;, &quot;days&quot;: 181, &quot;contributions&quot;: 712, &quot;active_days&quot;: 133, &quot;max_in_a_day&quot;: 31}</metadata>
 <g transform="translate(129.3 98)">
 <path fill="#b9c9dc" d="M-111.3 133.56l855.6 256.68v12l-855.6 -256.68Z"/>
 <path fill="#8299b2" d="M855.6 256.68l-111.3 133.56v12l111.3 -133.56Z"/>
@@ -2496,13 +2496,19 @@
 </g>
 <g transform="translate(0 -65)"><path fill="#80bafa" d="M-6.525 1.305l8.7 2.61v4l-8.7 -2.61Z"/><path fill="#254b83" d="M2.175 3.915l4.35 -5.22v4l-4.35 5.22Z"/><path fill="#c1e3ff" d="M-6.525 1.305l4.35 -5.22 8.7 2.61 -4.35 5.22Z"/></g>
 </g>
-<g data-date="2027-01-01" data-count="0" transform="translate(751.80 358.74)">
-<title>2027-01-01: 0 contributions</title>
-<g transform="translate(0 -2)"><path fill="#5dad90" d="M-20.025 4.005l26.7 8.01v2l-26.7 -8.01Z"/><path fill="#29807c" d="M6.675 12.015l13.35 -16.02v2l-13.35 16.02Z"/><path fill="#a5e4ae" d="M-20.025 4.005l13.35 -16.02 26.7 8.01 -13.35 16.02Z"/></g>
-<g transform="translate(-3 -7)"><ellipse rx="5" ry="2.7" fill="#073e43" opacity=".35"/><path d="M0 0v-6" stroke="#345152" stroke-width="2"/><path d="M0 -14L-4 -5 0 -2 4 -5Z" fill="#3ba97e"/><path d="M0 -14L4 -5 0 -2Z" fill="#004b50" opacity=".54"/></g>
-<g transform="translate(8 -4)"><ellipse rx="5" ry="2.7" fill="#073e43" opacity=".35"/><path d="M0 0v-6" stroke="#345152" stroke-width="2"/><path d="M0 -13L-4 -5 0 -2 4 -5Z" fill="#27c48a"/><path d="M0 -13L4 -5 0 -2Z" fill="#004b50" opacity=".54"/></g>
-<g transform="translate(-8 0)"><ellipse rx="5" ry="2.7" fill="#073e43" opacity=".35"/><path d="M0 0v-6" stroke="#345152" stroke-width="2"/><path d="M0 -11L-4 -5 0 -2 4 -5Z" fill="#3ba97e"/><path d="M0 -11L4 -5 0 -2Z" fill="#004b50" opacity=".54"/></g>
-<g transform="translate(2 3)"><ellipse rx="5" ry="2.7" fill="#073e43" opacity=".35"/><path d="M0 0v-6" stroke="#345152" stroke-width="2"/><path d="M0 -14L-4 -5 0 -2 4 -5Z" fill="#27c48a"/><path d="M0 -14L4 -5 0 -2Z" fill="#004b50" opacity=".54"/></g>
+<g data-date="2027-01-01" data-count="1" transform="translate(751.80 358.74)">
+<title>2027-01-01: 1 contribution</title>
+<g transform="translate(0 -2)"><path fill="#bfcee1" d="M-20.025 4.005l26.7 8.01v2l-26.7 -8.01Z"/><path fill="#889cb4" d="M6.675 12.015l13.35 -16.02v2l-13.35 16.02Z"/><path fill="#e2eaf1" d="M-20.025 4.005l13.35 -16.02 26.7 8.01 -13.35 16.02Z"/></g>
+<g transform="translate(0 -20)"><path fill="#62c8dd" d="M-16.65 3.33l22.2 6.66v18l-22.2 -6.66Z"/><path fill="#175885" d="M5.55 9.99l11.1 -13.32v18l-11.1 13.32Z"/><path fill="#b0f4fc" d="M-16.65 3.33l11.1 -13.32 22.2 6.66 -11.1 13.32Z"/></g>
+<g transform="matrix(1 .3 0 1 -16.65 1.33)">
+<path d="M14 -4h2.4M18 -4h2.4M10 -9h2.4M14 -9h2.4M18 -9h2.4M10 -14h2.4M18 -14h2.4" stroke="#94a6ba" stroke-width="2.25" opacity="0.9"/>
+<path d="M2 -4h2.4M6 -4h2.4M10 -4h2.4M2 -9h2.4M6 -9h2.4M2 -14h2.4M6 -14h2.4M14 -14h2.4" stroke="#caffed" stroke-width="2.25" opacity="0.9"/>
+</g>
+<g transform="matrix(.5 -.6 0 1 5.55 7.99)">
+<path d="M10 -4h2.4M14 -4h2.4M18 -4h2.4M2 -9h2.4M6 -9h2.4M6 -14h2.4M10 -14h2.4M14 -14h2.4M18 -14h2.4" stroke="#94a6ba" stroke-width="2.25" opacity="0.58"/>
+<path d="M2 -4h2.4M6 -4h2.4M10 -9h2.4M14 -9h2.4M18 -9h2.4M2 -14h2.4" stroke="#caffed" stroke-width="2.25" opacity="0.58"/>
+</g>
+<g transform="translate(0 -24)"><path fill="#62c8dd" d="M-6.525 1.305l8.7 2.61v4l-8.7 -2.61Z"/><path fill="#175885" d="M2.175 3.915l4.35 -5.22v4l-4.35 5.22Z"/><path fill="#b0f4fc" d="M-6.525 1.305l4.35 -5.22 8.7 2.61 -4.35 5.22Z"/></g>
 </g>
 <g data-date="2026-12-26" data-count="16" transform="translate(706.80 367.74)">
 <title>2026-12-26: 16 contributions</title>
@@ -2533,9 +2539,9 @@
 <g transform="translate(0 500)" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" fill="#1f2937">
 <text x="12" y="53" font-size="27" font-weight="600">Haven-mao</text>
 <text x="18" y="85" text-anchor="start" font-size="21" fill="#536172">Jul 05, 2026 – Jan 01, 2027</text>
-<text x="491" y="53" text-anchor="middle" font-size="36" font-weight="600">711</text>
+<text x="491" y="53" text-anchor="middle" font-size="36" font-weight="600">712</text>
 <text x="491" y="85" text-anchor="middle" font-size="21" fill="#536172">Contributions</text>
-<text x="692" y="53" text-anchor="middle" font-size="36" font-weight="600">132</text>
+<text x="692" y="53" text-anchor="middle" font-size="36" font-weight="600">133</text>
 <text x="692" y="85" text-anchor="middle" font-size="21" fill="#536172">Active days</text>
 <text x="893" y="53" text-anchor="middle" font-size="36" font-weight="600">31</text>
 <text x="893" y="85" text-anchor="middle" font-size="21" fill="#536172">Daily peak</text>
