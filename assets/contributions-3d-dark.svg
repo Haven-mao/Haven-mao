@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1003" height="612" viewBox="0 0 1003 612" role="img" aria-labelledby="calendar-title calendar-description">
 <title id="calendar-title">Haven-mao’s GitHub contribution city</title>
-<desc id="calendar-description">712 contributions from 2026-07-05 to 2027-01-01. Each lot is one day. Taller buildings mean more contributions. Parks indicate days without contributions.</desc>
-<metadata>{&quot;user&quot;: &quot;Haven-mao&quot;, &quot;source&quot;: &quot;https://github.com/users/Haven-mao/contributions&quot;, &quot;from&quot;: &quot;2026-07-05&quot;, &quot;to&quot;: &quot;2027-01-01&quot;, &quot;days&quot;: 181, &quot;contributions&quot;: 712, &quot;active_days&quot;: 133, &quot;max_in_a_day&quot;: 31}</metadata>
+<desc id="calendar-description">713 contributions from 2026-07-05 to 2027-01-02. Each lot is one day. Taller buildings mean more contributions. Parks indicate days without contributions.</desc>
+<metadata>{&quot;user&quot;: &quot;Haven-mao&quot;, &quot;source&quot;: &quot;https://github.com/users/Haven-mao/contributions&quot;, &quot;from&quot;: &quot;2026-07-05&quot;, &quot;to&quot;: &quot;2027-01-02&quot;, &quot;days&quot;: 182, &quot;contributions&quot;: 713, &quot;active_days&quot;: 134, &quot;max_in_a_day&quot;: 31}</metadata>
 <defs>
 <linearGradient id="sun" x2=".4" y2="1"><stop offset="0" stop-color="#81aace"/><stop offset="0.37" stop-color="#51769e"/><stop offset="0.37" stop-color="#325677"/><stop offset="1" stop-color="#122741"/></linearGradient>
 <linearGradient id="shade" x2=".4" y2="1"><stop offset="0" stop-color="#3b6287"/><stop offset="0.37" stop-color="#254465"/><stop offset="0.37" stop-color="#183454"/><stop offset="1" stop-color="#08172c"/></linearGradient>
@@ -3269,13 +3269,43 @@
 <path d="M0 39h14.7" stroke="#cae6ff" stroke-width="2" opacity=".85"/></g>
 </g>
 </g>
+<g data-date="2027-01-02" data-count="1" transform="translate(736.80 376.74)">
+<title>2027-01-02: 1 contribution</title>
+<g transform="translate(0 -2)"><path fill="#2d4053" d="M-20.25 4.05l27 8.1v2l-27 -8.1Z"/><path fill="#19283a" d="M6.75 12.15l13.5 -16.2v2l-13.5 16.2Z"/><path fill="#3a4e61" d="M-20.25 4.05l13.5 -16.2 27 8.1 -13.5 16.2Z"/></g>
+<rect transform="translate(0 -2) matrix(30 9 -15 18 0 0)" x="-0.35" y="-0.4" width="0.8" height="0.8" fill="#0a1729" opacity="0.42"/>
+<g transform="translate(0 -15)"><path fill="#5b7189" d="M-18 3.6l24 7.2v13l-24 -7.2Z"/><path fill="#30455c" d="M6 10.8l12 -14.4v13l-12 14.4Z"/><path fill="#7f99b4" d="M-18 3.6l12 -14.4 24 7.2 -12 14.4Z"/></g>
+<g transform="matrix(1 .3 0 -1 -18 1.6)">
+<path d="M1 4h22" stroke="#0a1729" stroke-width="4" opacity="0.58"/>
+<path d="M14.8 4h3.2" stroke="#ffd598" stroke-width="2.4" opacity=".9"/>
+<path d="M1 0V13M5.4 0V13M9.8 0V13M14.2 0V13M18.6 0V13M23 0V13" stroke="#cae6ff" stroke-width="1.1" opacity="0.25"/>
+<path d="M0 12h24" stroke="#cae6ff" stroke-width="2" opacity=".85"/></g>
+<g transform="matrix(.5 -.6 0 -1 6 8.8)">
+<path d="M1 4h22" stroke="#0a1729" stroke-width="4" opacity="0.58"/>
+<path d="M6 4h3.2M10.4 4h3.2" stroke="#ffd598" stroke-width="2.4" opacity=".9"/>
+<path d="M1 0V13M5.4 0V13M9.8 0V13M14.2 0V13M18.6 0V13M23 0V13" stroke="#cae6ff" stroke-width="1.1" opacity="0.25"/>
+<path d="M0 12h24" stroke="#cae6ff" stroke-width="2" opacity=".85"/></g>
+<g transform="translate(-3 -0.9)">
+<rect transform="translate(0 -15) matrix(30 9 -15 18 0 0)" x="-0.21" y="-0.27" width="0.54" height="0.54" fill="#0a1729" opacity="0.42"/>
+<g transform="translate(0 -24)"><path fill="#5b7189" d="M-12.15 2.43l16.2 4.86v9l-16.2 -4.86Z"/><path fill="#30455c" d="M4.05 7.29l8.1 -9.72v9l-8.1 9.72Z"/><path fill="#7f99b4" d="M-12.15 2.43l8.1 -9.72 16.2 4.86 -8.1 9.72Z"/></g>
+<g transform="matrix(1 .3 0 -1 -12.15 -12.57)">
+<path d="M1 4h14.2" stroke="#0a1729" stroke-width="4" opacity="0.58"/>
+<path d="M1 0V9M5.73333 0V9M10.4667 0V9M15.2 0V9" stroke="#cae6ff" stroke-width="1.1" opacity="0.25"/>
+<path d="M0 8h16.2" stroke="#cae6ff" stroke-width="2" opacity=".85"/></g>
+<g transform="matrix(.5 -.6 0 -1 4.05 -7.71)">
+<path d="M1 4h14.2" stroke="#0a1729" stroke-width="4" opacity="0.58"/>
+<path d="M1.6 4h3.53333M6.33333 4h3.53333" stroke="#ffd598" stroke-width="2.4" opacity=".9"/>
+<path d="M1 0V9M5.73333 0V9M10.4667 0V9M15.2 0V9" stroke="#cae6ff" stroke-width="1.1" opacity="0.25"/>
+<path d="M0 8h16.2" stroke="#cae6ff" stroke-width="2" opacity=".85"/></g>
+<rect transform="translate(0 -24) matrix(30 9 -15 18 0 0)" x="-0.185" y="-0.185" width="0.37" height="0.37" fill="#30534f" opacity="1"/>
+</g>
+</g>
 </g>
 <g transform="translate(0 500)" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" fill="#e6edf3">
 <text x="12" y="53" font-size="27" font-weight="600">Haven-mao</text>
-<text x="18" y="85" text-anchor="start" font-size="21" fill="#96a6b9">Jul 05, 2026 – Jan 01, 2027</text>
-<text x="491" y="53" text-anchor="middle" font-size="36" font-weight="600">712</text>
+<text x="18" y="85" text-anchor="start" font-size="21" fill="#96a6b9">Jul 05, 2026 – Jan 02, 2027</text>
+<text x="491" y="53" text-anchor="middle" font-size="36" font-weight="600">713</text>
 <text x="491" y="85" text-anchor="middle" font-size="21" fill="#96a6b9">Contributions</text>
-<text x="692" y="53" text-anchor="middle" font-size="36" font-weight="600">133</text>
+<text x="692" y="53" text-anchor="middle" font-size="36" font-weight="600">134</text>
 <text x="692" y="85" text-anchor="middle" font-size="21" fill="#96a6b9">Active days</text>
 <text x="893" y="53" text-anchor="middle" font-size="36" font-weight="600">31</text>
 <text x="893" y="85" text-anchor="middle" font-size="21" fill="#96a6b9">Daily peak</text>
