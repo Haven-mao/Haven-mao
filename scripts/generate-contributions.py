@@ -71,26 +71,22 @@ class ContributionParser(HTMLParser):
 
 PALETTES = {
     'dark': {
-        'text': '#f0f6fc', 'muted': '#9caec1', 'road': '#101d33', 'lane': '#819cb7',
-        'base': ('#172942', '#0a1429'), 'rim': '#41cfc0',
-        'plaza': ('#354a67', '#1b2944', '#4d6381'), 'grass': ('#12534d', '#0e363b', '#26836a'),
-        'trees': ('#40dc96', '#12ab80', '#76e5b3'),
-        'glass': [
-            ('#286199', '#152c5b', '#83c9ff'), ('#4263aa', '#222f67', '#a2c2ff'),
-            ('#197f94', '#0b3c60', '#62e0e3'), ('#178581', '#103f5c', '#7ef5d1'),
-        ],
-        'lights': ('#83eeff', '#9affdf', '#ffdb91'), 'trim': '#cefffb',
+        'text': '#e6edf3', 'muted': '#96a6b9', 'road': '#152132', 'lane': '#516071',
+        'base': ('#27384b', '#142132'), 'plaza': ('#2d4053', '#19283a', '#3a4e61'),
+        'lawn': ('#263e46', '#172f38', '#30534f'), 'trees': ('#507c73', '#234846'),
+        'sun': ('#81aace', '#51769e', '#325677', '#122741'),
+        'shade': ('#3b6287', '#254465', '#183454', '#08172c'),
+        'stone': ('#5b7189', '#30455c'), 'roof': '#7f99b4', 'frame': '#cae6ff',
+        'glass': '#0a1729', 'light': '#ffd598', 'spire': '#ffdfa9',
     },
     'light': {
-        'text': '#1f2937', 'muted': '#536172', 'road': '#94a6ba', 'lane': '#f5faff',
-        'base': ('#b9c9dc', '#8299b2'), 'rim': '#4f8692',
-        'plaza': ('#bfcee1', '#889cb4', '#e2eaf1'), 'grass': ('#5dad90', '#29807c', '#a5e4ae'),
-        'trees': ('#3ba97e', '#27c48a', '#70c96b'),
-        'glass': [
-            ('#80bafa', '#254b83', '#c1e3ff'), ('#8ea7ef', '#354985', '#d0dfff'),
-            ('#62c8dd', '#175885', '#b0f4fc'), ('#57d2b0', '#0b6072', '#bdffe9'),
-        ],
-        'lights': ('#d7f7ff', '#caffed', '#fff2ba'), 'trim': '#ffffff',
+        'text': '#202d3d', 'muted': '#596c80', 'road': '#9eacbb', 'lane': '#e5ecf0',
+        'base': ('#bccbd6', '#92a6b6'), 'plaza': ('#b1c2cc', '#8da1b1', '#dde5ea'),
+        'lawn': ('#99b4ad', '#779997', '#c8dcd1'), 'trees': ('#8ab4a1', '#517e79'),
+        'sun': ('#badbe9', '#90b7cd', '#6c9ab7', '#385a74'),
+        'shade': ('#7397b0', '#476786', '#335772', '#1c3147'),
+        'stone': ('#d9e2ea', '#93a9bc'), 'roof': '#d1dfeb', 'frame': '#f8fcff',
+        'glass': '#294963', 'light': None, 'spire': '#355570',
     },
 }
 
@@ -112,6 +108,18 @@ def block(z: int, height: int, size: float, colors: tuple[str, ...]) -> str:
     )
 
 
+def glass_gradients(p: dict) -> list[str]:
+    gradients = []
+    for face in ('sun', 'shade'):
+        # A single, angled reflection in each curtain wall.
+        stops = ''.join(
+            f'<stop offset="{offset}" stop-color="{color}"/>'
+            for offset, color in zip((0, .37, .37, 1), p[face])
+        )
+        gradients.append(f'<linearGradient id="{face}" x2=".4" y2="1">{stops}</linearGradient>')
+    return ['<defs>', *gradients, '</defs>']
+
+
 def streets(weeks: int, length: float, p: dict) -> list[str]:
     x, y = 30 * length, 9 * length
     u, v = -15 * DEPTH, 18 * DEPTH
@@ -120,85 +128,111 @@ def streets(weeks: int, length: float, p: dict) -> list[str]:
     for week in range(4, weeks, 4):
         roads.append(f'M{week + (week//4 - .5)*AVENUE} 0V{DEPTH}')
     return [
-        f'<path fill="{left}" d="M{u} {v}l{x} {y}v12l{-x} {-y}Z"/>',
-        f'<path fill="{right}" d="M{x} {y}l{u} {v}v12l{-u} {-v}Z"/>',
-        f'<path d="M{u} {v+7}l{x} {y} {-u} {-v}" fill="none" stroke="{p["rim"]}" stroke-width="1.6"/>',
+        f'<path fill="{left}" d="M{u} {v}l{x} {y}v9l{-x} {-y}Z"/>',
+        f'<path fill="{right}" d="M{x} {y}l{u} {v}v9l{-u} {-v}Z"/>',
         f'<g transform="{GROUND}">',
         f'<rect width="{length}" height="{DEPTH}" fill="{p["road"]}"/>',
-        f'<path d="{"".join(roads)}" stroke="{p["lane"]}" stroke-width=".043" stroke-dasharray=".2 .16"/>',
+        f'<path d="{"".join(roads)}" stroke="{p["lane"]}" stroke-width=".035" stroke-dasharray=".18 .17"/>',
         '</g>',
     ]
 
 
 def park(p: dict, rng: Random) -> list[str]:
-    parts = [block(0, 2, .89, p['grass'])]
+    parts = [block(0, 2, .9, p['lawn'])]
+    sun, shade = p['trees']
     trees = [(-3, -5), (8, -2), (-8, 2), (2, 5)]
     for x, y in trees[:rng.randint(2, 4)]:
-        h = rng.randint(9, 16)
+        h = rng.randint(10, 17)
         parts.append(
             f'<g transform="translate({x} {y-2})">'
-            '<ellipse rx="5" ry="2.7" fill="#073e43" opacity=".35"/>'
-            '<path d="M0 0v-6" stroke="#345152" stroke-width="2"/>'
-            f'<path d="M0 {-h}L-4 -5 0 -2 4 -5Z" fill="{rng.choice(p["trees"])}"/>'
-            f'<path d="M0 {-h}L4 -5 0 -2Z" fill="#004b50" opacity=".54"/></g>'
+            f'<ellipse cx="3" rx="6" ry="2.6" fill="{shade}" opacity=".4"/>'
+            f'<path d="M0 0v-6" stroke="{shade}" stroke-width="1.6"/>'
+            f'<ellipse cy="{-h/2-1}" rx="4.5" ry="{h/2-1}" fill="{shade}"/>'
+            f'<ellipse cx="-1.2" cy="{-h/2-2}" rx="3.3" ry="{h/2-2}" fill="{sun}"/></g>'
         )
     return parts
 
 
-def windows(z: int, height: int, size: float, style: int, rng: Random, p: dict) -> list[str]:
-    parts = []
-    light = rng.choice(p['lights'])
+def facade(z: int, height: int, size: float, fins: bool, rng: Random, p: dict) -> list[str]:
+    # Work in local wall coordinates, with y increasing towards the roof.
+    width = 30 * size
     walls = [
-        f'matrix(1 .3 0 1 {-22.5*size:g} {4.5*size-z:g})',
-        f'matrix(.5 -.6 0 1 {7.5*size:g} {13.5*size-z:g})',
+        f'matrix(1 .3 0 -1 {-22.5*size:g} {4.5*size-z:g})',
+        f'matrix(.5 -.6 0 -1 {7.5*size:g} {13.5*size-z:g})',
     ]
-    width = round(30 * size)
-    for transform, opacity in zip(walls, (.9, .58)):
-        parts.append(f'<g transform="{transform}">')
-        dim, lit = [], []
-        for y in range(4, height - 1, 5):
-            if style == 1:
-                row = lit if rng.random() < .38 else dim
-                row.append(f'M1 {-y}h{width-2}')
-            else:
-                for col in range(2, width - 2, 4):
-                    row = lit if rng.random() < .37 else dim
-                    row.append(f'M{col} {-y}h2.4')
-        for lines, color in [(dim, p['road']), (lit, light)]:
-            if lines:
-                parts.append(f'<path d="{"".join(lines)}" stroke="{color}" stroke-width="2.25" opacity="{opacity}"/>')
-        if style == 2:
-            parts.append(f'<path d="M1 0V{-height}M{width-1} 0V{-height}" stroke="{p["trim"]}" opacity=".78"/>')
-        parts.append('</g>')
+    floors = range(4, height - 2, 6 if fins else 7)
+    bands = ''.join(f'M1 {y}h{width-2:g}' for y in floors)
+    bays = max(2, round(width / 5))
+    step = (width - 2) / bays
+    ribs = ''.join(f'M{1+i*step:g} 0V{height}' for i in range(bays + 1))
+    parts = []
+    for wall in walls:
+        parts.append(f'<g transform="{wall}">')
+        parts.append(
+            f'<path d="{bands}" stroke="{p["glass"]}" stroke-width="{1 if fins else 4}" '
+            f'opacity="{.25 if fins else .58}"/>'
+        )
+        if p['light']:
+            lit = ''.join(
+                f'M{1.6+i*step:g} {y}h{step-1.2:g}' for y in floors for i in range(bays)
+                if rng.random() < .30
+            )
+            if lit:
+                parts.append(f'<path d="{lit}" stroke="{p["light"]}" stroke-width="2.4" opacity=".9"/>')
+        parts.append(f'<path d="{ribs}" stroke="{p["frame"]}" stroke-width="1.1" opacity="{.48 if fins else .25}"/>')
+        parts.append(f'<path d="M0 {height-1}h{width:g}" stroke="{p["frame"]}" stroke-width="2" opacity=".85"/></g>')
     return parts
 
 
-def tower(height: int, p: dict, rng: Random) -> list[str]:
-    colors = rng.choice(p['glass'])
-    style = rng.randrange(3)
-    size = rng.choice((.62, .68, .74))
-    parts = [block(0, 2, .89, p['plaza'])]
-    spire = height >= 135 or (height >= 80 and style == 2)
-    stepped = height > 54 and (style == 0 or spire)
-    crown = 18 if spire else 4
-    body = height - crown - (12 if stepped else 0)
-    parts.append(block(2, body, size, colors))
-    parts.extend(windows(2, body, size, style, rng, p))
-    z = 2 + body
-    if stepped:
-        size = .48
-        parts.append(block(z, 12, size, colors))
-        parts.extend(windows(z, 12, size, 1, rng, p))
-        z += 12
+def tower_sections(height: int, rng: Random) -> list[tuple[int, float, float]]:
+    """Return (rise, footprint, horizontal offset) for each tier, excluding the spire."""
+    if height >= 180:
+        return [(height - 68, .76, 0), (44, .55, 0), (24, .35, 0)]
+    if height >= 135 or (height >= 95 and rng.random() < .6):
+        crown = round(height * .31)
+        return [(height - crown, .74, 0), (crown, .49, rng.choice((-.12, .12)))]
+    if 18 <= height <= 48 and rng.random() < .6:
+        return [(height - 9, .8, 0), (9, .54, -.1)]
+    return [(height, rng.choice((.64, .7, .76)), 0)]
+
+
+def terrace(z: int, width: float, depth: float, fill: str, offset: float = 0, opacity: float = 1) -> str:
+    return (
+        f'<rect transform="translate(0 {-z}) {GROUND}" x="{offset-width/2:g}" y="{-depth/2:g}" '
+        f'width="{width:g}" height="{depth:g}" fill="{fill}" opacity="{opacity}"/>'
+    )
+
+
+def tower(height: int, p: dict, rng: Random, *, is_peak: bool) -> list[str]:
+    parts = [block(0, 2, .9, p['plaza'])]
+    # Take the spire out of the total so that the tip marks the bar height.
+    spire = 16 if is_peak else 0
+    sections = tower_sections(height - spire, rng)
+    fins = height >= 85 or (height > 40 and rng.random() < .6)
+    walls = ('url(#sun)', 'url(#shade)') if fins else p['stone']
+    # Pick the roof before the night-only window lights consume random values.
+    roof_detail = not spire and rng.random() < (.38 if fins else .35)
+    z = 2
+    base_size = .9
+    for index, (rise, size, offset) in enumerate(sections):
+        if offset:
+            parts.append(f'<g transform="translate({30*offset:g} {9*offset:g})">')
+        shadow = min(.06, (base_size - size) / 2 - offset)
+        parts.append(terrace(z, size, size, p['glass'], offset=shadow, opacity=.42))
+        parts.append(block(z, rise, size, (*walls, p['roof'])))
+        parts.extend(facade(z, rise, size, fins, rng, p))
+        if roof_detail and index == len(sections) - 1:
+            inset = size - (.22 if fins else .17)
+            depth = inset * .48 if fins else inset
+            parts.append(terrace(z + rise, inset, depth, p['sun'][1] if fins else p['lawn'][2]))
+        if spire:
+            parts.append(f'<path d="M{7.5*size:g} {13.5*size-z:g}v{-rise}" stroke="{p["spire"]}" stroke-width="1.9"/>')
+        if offset:
+            parts.append('</g>')
+        z += rise
+        base_size = size
     if spire:
-        parts.append(block(z, 6, .25, colors))
-        parts.append(f'<path d="M0 {-z-6}v-12" stroke="{p["trim"]}" stroke-width="1.8"/>')
-        parts.append(f'<circle cy="{-z-18}" r="2.1" fill="#ff6b58"/>')
-    elif style == 1:
-        parts.append(block(z, 2, size - .16, (*colors[:2], p['plaza'][0])))
-        parts.append(block(z + 2, 2, .24, colors))
-    else:
-        parts.append(block(z, 4, .29, colors))
+        parts.append(f'<path d="M0 {-z}v{-spire}" stroke="{p["spire"]}" stroke-width="1.6"/>')
     return parts
 
 
@@ -233,6 +267,7 @@ def render_svg(days: list[dict], login: str, theme: str, mobile: bool = False) -
         f'<title id="calendar-title">{escape(login)}’s GitHub contribution city</title>',
         f'<desc id="calendar-description">{total:,} contributions from {start} to {end}. Each lot is one day. Taller buildings mean more contributions. Parks indicate days without contributions.</desc>',
         f'<metadata>{escape(json.dumps(metadata, ensure_ascii=False))}</metadata>',
+        *glass_gradients(p),
         f'<g transform="translate({18 + 15*DEPTH} {top})">',
         *streets(weeks, length, p),
     ]
@@ -244,7 +279,7 @@ def render_svg(days: list[dict], login: str, theme: str, mobile: bool = False) -
             f'<g data-date="{day["date"]}" data-count="{count}" transform="translate({x:.2f} {y:.2f})">',
             f'<title>{day["date"]}: {count} contribution{"" if count == 1 else "s"}</title>',
         ])
-        parts.extend(tower(h, p, rng) if h else park(p, rng))
+        parts.extend(tower(h, p, rng, is_peak=count == peak) if h else park(p, rng))
         parts.append('</g>')
     parts.extend([
         '</g>',
